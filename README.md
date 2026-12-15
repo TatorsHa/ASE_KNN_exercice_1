@@ -79,3 +79,7 @@ Run the tests with:
 ```powershell
 uv run python -m unittest discover -s tests -v
 ```
+
+## AI disclaimer
+
+I used AI to setup the project and to generate the plots and the main file. The KNN implementation are ones I previously used in other classes. The readme file is 90% hand written.
