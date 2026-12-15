@@ -25,13 +25,9 @@ class KNN_basic:
             np.sum((self.X_train - x) ** 2, axis=1)
         )
 
-        # Find the indices of the k closest samples
+        # Find the indices of the k closest samples and get their samples, then count how often each label occurs
         indices = np.argsort(distances)[:self.k]
-
-        # Get the labels of the closest samples
         labels = self.y_train[indices]
-
-        # Count how often each label occurs
         votes = np.bincount(labels)
 
         # Return the most frequent label
